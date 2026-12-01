@@ -143,6 +143,55 @@ const seedProjects = [
         },
     },
 
+    {
+    slug: "skillsphere-online-learning-platform",
+    title: "SkillSphere - Online Learning Management Platform",
+    description: "A full-stack online learning platform that enables students to explore courses, enroll in programs, manage their learning activities, and access course information. The platform includes admin management, course reviews, ratings, wishlist, and student dashboard features.",
+    thumbnail: "/images/projects/skills.png",
+    technologies: ["React.js", "Laravel", "PHP", "MySQL", "Bootstrap", "REST API", "Sanctum"],
+    contributorIds: ["m2"],
+    categories: ["Full Stack Development", "Web Applications", "Education Technology"],
+    featured: true,
+    year: "2026",
+    liveDemoUrl: "",
+    githubUrl: "https://github.com/shivamsccs2024-java/SkillSphere",
+
+    detail: {
+        overview: "SkillSphere is a full-stack online learning management platform designed to connect students with educational courses through a user-friendly interface. Students can browse courses, view detailed course information, enroll in courses, manage wishlists, submit reviews and ratings, and track their enrolled courses through a personalized dashboard. Administrators can manage courses, students, enrollments, and contact messages through an admin dashboard.",
+
+        problem: "Students need a centralized platform to discover learning opportunities, explore course details, enroll in courses, and manage their learning activities. Administrators also need an efficient way to manage courses, student accounts, enrollments, and platform activities.",
+
+        solution: "Designed and developed a full-stack web application using React.js for the frontend and Laravel for backend development. Created RESTful APIs, integrated MySQL database operations, implemented authentication using Laravel Sanctum, and developed student and admin functionalities with a responsive user interface.",
+
+        keyFeatures: [
+            "User registration and login authentication",
+            "Role-based access for Students and Administrators",
+            "Course listing and detailed course information",
+            "Advanced course search and filtering",
+            "Course enrollment management",
+            "Student dashboard and enrolled courses",
+            "Course wishlist management",
+            "Course reviews and ratings",
+            "Course image upload and preview",
+            "Admin dashboard with statistics and analytics",
+            "Admin course creation, editing, and management",
+            "Student management and account status control",
+            "Enrollment management",
+            "Contact message management",
+            "Student profile management",
+            "Learning progress and roadmap management",
+            "Course YouTube videos and PDF learning materials management"
+        ],
+
+        contributions: [
+            {
+                memberId: "m2",
+                note: "Designed and developed the SkillSphere application using React.js, Laravel, PHP, and MySQL. Implemented RESTful APIs, user authentication using Laravel Sanctum, course management, student enrollment, wishlist, reviews and ratings, and admin dashboard functionalities. Integrated frontend components with backend APIs using Axios, implemented database operations, handled image uploads, and tested APIs using Postman. Managed source code using Git and GitHub."
+            }
+        ],
+    },
+},
+
     // {
     //     slug: "Ecommerce Project",
     //     title: "Ecommerce Project",
