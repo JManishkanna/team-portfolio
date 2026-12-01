@@ -62,9 +62,90 @@ const seedProjects = [
             ],
         },
     },
+
+    {
+        slug: "ecommerce-application",
+        title: "E-Commerce Application",
+        description: "A feature-rich e-commerce web application with customer shopping, product management, order processing, wishlist, payment integration, and artist product selling functionality.",
+        thumbnail: "/images/projects/ecommerce.jpeg",
+        technologies: ["Laravel", "PHP", "MySQL", "HTML", "CSS", "JavaScript", "jQuery"],
+        contributorIds: ["m2"],
+        categories: ["Backend Development", "Web Applications"],
+        featured: true,
+        year: "2023",
+        liveDemoUrl: "",
+        githubUrl: "",
+        detail: {
+            overview: "An e-commerce web application designed to manage online shopping operations, customer accounts, products, orders, payments, and administrative activities. The application also supports artists who can register, sell their own products, and participate in revenue sharing.",
+
+            problem: "The application required a centralized platform to manage customer shopping activities, product information, order processing, payment functionality, and multiple administrative operations.",
+
+            solution: "Developed and maintained backend modules using Laravel and MySQL. Created RESTful APIs and integrated them with frontend applications. Implemented new features, authentication functionality, and resolved QA-reported issues.",
+
+            keyFeatures: [
+                "Customer registration, login, and dashboard",
+                "Product listing, search, and wishlist functionality",
+                "Admin modules for Product, Category, User, Role, and Order Management",
+                "Shipping, Payment, Banner, Theme, and Supplier management",
+                "Two-Factor Authentication (2FA)",
+                "Stripe payment-related functionality",
+                "Order cancellation and region-based pricing",
+                "Artist registration, product selling, and revenue sharing"
+            ],
+
+            contributions: [
+                {
+                    memberId: "m2",
+                    note: "Developed and maintained Laravel backend modules, created RESTful APIs, integrated APIs with frontend applications, implemented Two-Factor Authentication, and resolved QA-reported and production issues. Worked with MySQL, Postman, and Git."
+                }
+            ],
+        },
+    },
+
+
+    {
+        slug: "resume-builder-application",
+        title: "Resume Builder Application",
+        description: "A web-based resume builder application that allows users to create, customize, and download professional resumes using predefined templates and subscription-based features.",
+        thumbnail: "/images/projects/resume.jpeg",
+        technologies: ["Laravel", "PHP", "MySQL", "Angular"],
+        contributorIds: ["m2"],
+        categories: ["Backend Development", "Web Applications"],
+        featured: true,
+        year: "2023",
+        liveDemoUrl: "",
+        githubUrl: "",
+        detail: {
+            overview: "A resume builder platform that enables users to create professional resumes using predefined templates. Users can customize resume sections, modify designs, create cover letters, and download resumes. The application also includes subscription and payment functionality.",
+
+            problem: "Users needed an easy-to-use platform to create professional resumes without designing documents manually. The application required template management, resume customization, user subscriptions, and payment functionality.",
+
+            solution: "Developed and maintained backend modules using Laravel and MySQL. Designed RESTful APIs and integrated them with the Angular frontend. Worked on admin functionalities, subscription modules, and application enhancements.",
+
+            keyFeatures: [
+                "User registration and login",
+                "Resume template selection",
+                "Free one-page resume creation",
+                "Resume customization and section management",
+                "Resume design, background, and font customization",
+                "Cover letter creation",
+                "Subscription and payment management",
+                "Resume PDF generation and download",
+                "Admin management for User, Template, Category, Banner, and Color modules"
+            ],
+
+            contributions: [
+                {
+                    memberId: "m2",
+                    note: "Developed and maintained Laravel admin modules, created RESTful APIs, integrated backend APIs with the Angular frontend, implemented new application features, and resolved QA-reported issues. Worked with MySQL, Postman, and Git."
+                }
+            ],
+        },
+    },
+
     // {
-    //     slug: "verdant-cart",
-    //     title: "VerdantCart",
+    //     slug: "Ecommerce Project",
+    //     title: "Ecommerce Project",
     //     description: "A plant-nursery storefront with an offline-tolerant cart, optimistic checkout and an admin panel small enough to learn in a day.",
     //     thumbnail: "/images/projects/verdant-cart.svg",
     //     technologies: ["React", "JavaScript", "Node.js", "Express", "MongoDB", "Bootstrap"],

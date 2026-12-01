@@ -9,7 +9,7 @@ export const brand = {
      * deliver mail, so nothing real is fabricated. Replace with your own inboxes.
      */
     email: "hello@fullstackcrew.example",
-    location: "Bengaluru, India",
+    location: "Chennai, India",
 };
 export const navItems = [
     { label: "Home", to: "/", accent: "#4361EE" },
